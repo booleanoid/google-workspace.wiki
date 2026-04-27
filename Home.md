@@ -10,6 +10,7 @@
 - [Google Meet 設定](meet)
 - [Google カレンダー設定](calendar)
 - [セキュリティ・アクセス管理設定](security)
+- [非管理ユーザーのメール送受信設定](external-user-email)
 
 ## 参考リンク
 
